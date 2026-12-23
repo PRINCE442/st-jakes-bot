@@ -30,7 +30,13 @@ def load_questions():
 
 
 def main():
+    # Optional: pass question numbers to run only those, e.g.
+    #   python tests/run_questions.py 1 2 7
+    # Each question uses one request from the free-tier daily quota.
+    only = {int(arg) for arg in sys.argv[1:]}
     for number, question, expected in load_questions():
+        if only and number not in only:
+            continue
         kind = "ANSWER" if number <= 15 else "SHOULD SAY NOT SURE"
         print(f"#{number} [{kind}] {question}")
         try:

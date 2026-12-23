@@ -46,3 +46,4 @@ Fill this in each time you test the bot, so you can show it getting better.
 |---|---|---|---|---|
 | 2026-12-10 | Baseline, gemini-3.6-flash, via tests/run_questions.py | 14/15 | 5/5 | #2 listed all three terms' start dates instead of the next one; the bot didn't know today's date |
 | 2026-12-10 | Added today's date to the prompt and fixed the prompt's sentence order | #2 now right; only 6 questions ran before the daily quota ran out | not tested | Rerun the full test once the quota resets |
+| 2026-12-23 | Prompt: answer only what was asked in 1–3 sentences; fixed wording for unknowns | 3/3 (ran #1, #2, #7) | 2/2 (ran #18, #19) | Replies now 1–2 sentences, e.g. JSS1 fees went from a full price list to one line. Saving quota for the phone test |
